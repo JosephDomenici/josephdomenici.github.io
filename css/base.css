@@ -21,7 +21,7 @@ html {
 
 body {
 	background: #161616;
-	color: #F0EFED;
+	color: #CCC; /* F0EFED */
 	font-family: "Lato";
 	font-size: 16px;
 	line-height: 1.5em;
@@ -33,12 +33,11 @@ body {
 }
 
 a {
-	color: #5BF;
-	text-decoration: none;
+	color: #FFF;
+	font-weight: 600;
 }
 
 h1, h2, h3 {
-	color: #FFF;
 	font-family: "Inter";
 	font-weight: 800;
 	line-height: 1em;
@@ -46,11 +45,13 @@ h1, h2, h3 {
 	
 	a {
 		color: #FFF;
+		font-weight: 800;
 	}
 }
 
 h1 {
 	font-size: 3em;
+	color: #5BF;
 }
 
 body > h1 {
@@ -59,10 +60,12 @@ body > h1 {
 
 h2 {
 	font-size: 2em;
+	color: #FFF;
 }
 
 h3 {
 	font-size: 1em;
+	color: #FFF;
 }
 
 ol {
