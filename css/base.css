@@ -20,7 +20,7 @@ html {
 }
 
 body {
-	background: #161619;
+	background: #161616;
 	color: #F0EFED;
 	font-family: "Lato";
 	font-size: 16px;
@@ -84,22 +84,6 @@ img {
 	
 	border: solid 1px #FFFFFF50;
 	border-style: solid;
-}
-
-.unselectable {
-	user-select: none;
-	-webkit-user-select: none;
-	
-	white-space: pre;
-}
-
-.wrapper-footer {
-	display: flex;
-	justify-content: space-between;
-	
-	p {
-		margin: 0;
-	}
 }
 
 @media screen and (width <= 600px) {
